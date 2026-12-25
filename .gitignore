@@ -1,0 +1,4 @@
+# Downloaded texts. Recreate with tools/fetch.py
+sources/
+__pycache__/
+.DS_Store
