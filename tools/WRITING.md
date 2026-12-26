@@ -13,7 +13,7 @@ Read this file and `template/example.py` first. Aim: a reader understands the su
 7. **Makkan or Madinan** only if a source in `sources/` says it, with evidence.
 8. **Sensitive passages** (fighting, punishment, other faiths, women, slavery): give the context the tafsir gives, accurately and calmly. No modern politics, no softening that the source doesn't support.
 9. **Named people:** don't name a Companion as the one blamed in a report unless the source grades it authentic.
-10. Write ﷺ after the Prophet's name or title. Plain English, short sentences, no em dashes, British spelling outside quotations. Explain Arabic terms.
+10. Write ﷺ after the Prophet's name or title. Plain English, short sentences, no em dashes, British spelling outside quotations. Explain Arabic terms. In our own wording use Arabic names for prophets and other people (Musa, 'Isa, Ibrahim, Nuh, Lut, Jibril), except Pharaoh. Leave quoted translations as they are.
 11. **Art:** simple flat inline SVG of objects, places, patterns or nature from the surah. No people, faces, animals, angels, prophets, or pictures of Allah, Paradise or Hell as if real. Each page needs its own idea and its own colours, not a copy of another surah's.
 
 ## Steps
