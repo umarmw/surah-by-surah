@@ -17,7 +17,17 @@ NAMES = {"kathir": "Tafsir Ibn Kathir", "maarif": "Ma'arif al-Qur'an", "mukhtasa
          "wahidi": "Al-Wahidi, Asbab al-Nuzul", "note": "Saheeh International footnote", "verse": "Quran"}
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 BANNED = ["try this", "reflection based on", "chosen for this page"]
+COLLECTORS = re.compile(r"Ahmad|Tirmidh|Dawud|Nasa'i|Majah|Tabarani|Hakim|Bazzar|Bayhaqi|Ibn Hibban|Abi Hatim|Ibn Ishaq|Wahidi|Daraqutni|Abu Ya'la")
+GRADED = re.compile(r"Bukhari|Muslim\b|sahih|hasan|authentic|graded", re.I)
 ARABIC = re.compile(r"[\u0600-\u06ff\ufb50-\ufdff\ufe70-\ufefe]+")
+
+def contrast(a, b):
+    def lum(h):
+        v = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        r, g, b = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in v]
+        return 0.2126 * r + 0.7152 * g + 0.0722 * b
+    x, y = sorted((lum(a), lum(b)))
+    return (y + 0.05) / (x + 0.05)
 
 class Problem(Exception):
     pass
@@ -140,6 +150,20 @@ class Page:
         for li in re.findall(r"<li>.*?</li>", "".join(re.findall(r'<ol class="les">.*?</ol>', self.body, re.S)), re.S):
             if "[[quote" not in li and "[[ex" not in li:
                 self.errors.append("lesson without quoted evidence: " + re.sub(r"<[^>]+>|\[\[.*?\]\]", " ", li)[:60].strip())
+
+        # Key places need the Quran, a tafsir, Al-Bukhari, Muslim, or a hadith whose stated grading is on the page.
+        for sec in re.findall(r"<section.*?</section>", self.body, re.S):
+            if not re.search(r'class="[^"]*ask|class="les"|<h2>The greatness', sec):
+                continue
+            for label in re.findall(r"\[\[cite (.*?)\|\|", sec, re.S):
+                if COLLECTORS.search(label) and not GRADED.search(label):
+                    self.errors.append(f'"{label.strip()}": in the opening quote, greatness, lessons and closing, use Al-Bukhari, '
+                                       "Muslim, or a hadith the source grades sahih or hasan, and say so in the label")
+        th = self.meta.get("theme", {})
+        for a, b in [("#ffffff", "main"), ("#ffffff", "second"), ("#ffffff", "accent"), ("ink", "tint"), ("soft", "tint"),
+                     ("accent", "tint"), ("inkNight", "night"), ("softNight", "tintNight"), ("linkNight", "tintNight")]:
+            if th and (c := contrast(th.get(a, a), th[b])) < 4.5:
+                self.errors.append(f"colours {a} on {b} are too hard to read (contrast {c:.1f}, needs 4.5)")
 
     def build(self):
         self.lint()

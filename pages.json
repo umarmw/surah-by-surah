@@ -1,0 +1,502 @@
+{
+ "1": {
+  "name": "al-fatihah",
+  "artifact": "c18c2567-0e8c-43bc-9fb9-53a7b942454d",
+  "url": "https://claude.ai/artifact/QuCpEedsE4TauA5sAzoSXW"
+ },
+ "8": {
+  "name": "al-anfal",
+  "artifact": "c111e290-2ea3-4082-b43c-ec3d592e24bb",
+  "url": "https://claude.ai/artifact/QqnRie9xYX5h2xwD4saocn"
+ },
+ "10": {
+  "name": "yunus",
+  "artifact": "6149f973-bb6a-49d8-9ce2-8ed80cd1b6d9",
+  "url": "https://claude.ai/artifact/D1nwRYcvyPbsPTFAW1PjEp"
+ },
+ "11": {
+  "name": "hud",
+  "artifact": "8c67b9a4-7834-4fb6-8c5b-cacb080c4607",
+  "url": "https://claude.ai/artifact/JLbTeBbugJ1hqRF9vostvA"
+ },
+ "12": {
+  "name": "yusuf",
+  "artifact": "e693df1f-528c-4095-9501-973bc7bef270",
+  "url": "https://claude.ai/artifact/VURBzSVgbNUPkdf7ScyTb5"
+ },
+ "16": {
+  "name": "an-nahl",
+  "artifact": "20e17482-a1b8-4015-b02d-bd24e0967784",
+  "url": "https://claude.ai/artifact/54VfvSoCCSr1dFsz6Fq9MV"
+ },
+ "17": {
+  "name": "al-isra",
+  "artifact": "b88a7a46-b6d5-4f73-a8e4-b03e71f0bd8e",
+  "url": "https://claude.ai/artifact/PnhVrbRJ1HQreen6B7zMBs"
+ },
+ "18": {
+  "name": "al-kahf",
+  "artifact": "c74cdb9f-86e0-44eb-8bd5-ac494741c7f0",
+  "url": "https://claude.ai/artifact/RcQXUq7QD7QgGCohGbEhHh"
+ },
+ "19": {
+  "name": "maryam",
+  "artifact": "3db54125-1800-4e5b-8389-990bc3ed1c09",
+  "url": "https://claude.ai/artifact/8cxabSvuj63qDWeUbgK6ME"
+ },
+ "20": {
+  "name": "ta-ha",
+  "artifact": "3c335790-2763-431e-91a4-e54c0893ee37",
+  "url": "https://claude.ai/artifact/8SANiT6AbZZmbUikWfgzZU"
+ },
+ "21": {
+  "name": "al-anbiya",
+  "artifact": "fe37b0ba-4182-4dc6-a0fc-cbf14e21f2cf",
+  "url": "https://claude.ai/artifact/YPjEhMa18rJJZ4wSe4C2wg"
+ },
+ "22": {
+  "name": "al-hajj",
+  "artifact": "88f6140f-ef94-4be3-b7ce-34ca1dc1257b",
+  "url": "https://claude.ai/artifact/Huvr4uA64C5DEDZGfqdYux"
+ },
+ "27": {
+  "name": "an-naml",
+  "artifact": "f690b5d5-8d21-445b-aa97-95d2ec6cbf23",
+  "url": "https://claude.ai/artifact/XSvUeubsXxoWUx54aBjLgJ"
+ },
+ "28": {
+  "name": "al-qasas",
+  "artifact": "2794f0a2-0431-4eab-9ef5-b1227e95b4fb",
+  "url": "https://claude.ai/artifact/5tVKaoVf5coLaYKCZgqSyQ"
+ },
+ "29": {
+  "name": "al-ankabut",
+  "artifact": "365170bf-325e-46a1-a81c-dcc6197a8f15",
+  "url": "https://claude.ai/artifact/7i2oqJMja9dFk7RnseSVG8"
+ },
+ "30": {
+  "name": "ar-rum",
+  "artifact": "cb654494-ce2c-4d1d-801a-8cc88f407d88",
+  "url": "https://claude.ai/artifact/S7jjrd1Y5dHNrWSLxj3NEK"
+ },
+ "31": {
+  "name": "luqman",
+  "artifact": "9cb6aa57-5fa1-498b-a631-acce5b1e9fa2",
+  "url": "https://claude.ai/artifact/LMPyEPe5hFJXv8m3eMHQTb"
+ },
+ "32": {
+  "name": "as-sajdah",
+  "artifact": "46098146-63bf-4ecd-9425-efae168639a7",
+  "url": "https://claude.ai/artifact/9ecVs8VCdkDuk4Cb8KTmJE"
+ },
+ "33": {
+  "name": "al-ahzab",
+  "artifact": "79641579-c0f4-4588-8922-4c66f4fb546d",
+  "url": "https://claude.ai/artifact/FzQvyZAsVkYevxzPUrCzpU"
+ },
+ "34": {
+  "name": "saba",
+  "artifact": "eb2da709-13ff-4a47-97d2-17c826b5c46a",
+  "url": "https://claude.ai/artifact/W3NL29fupbvGbqw6t4TPXf"
+ },
+ "35": {
+  "name": "fatir",
+  "artifact": "f41c29cc-abad-4a9a-b7a6-bd900509e1b8",
+  "url": "https://claude.ai/artifact/X9LZPcCPkjWsqR54BmL7UB"
+ },
+ "36": {
+  "name": "ya-sin",
+  "artifact": "666b3854-f30c-4dbf-b4c2-ebecf9f757ae",
+  "url": "https://claude.ai/artifact/DeXtcwt7PBZDxoTu4wUBSd"
+ },
+ "37": {
+  "name": "as-saffat",
+  "artifact": "1ff87ca2-3369-4912-8889-1f831cc97618",
+  "url": "https://claude.ai/artifact/4wyeGy1d3gHmzjif75an87"
+ },
+ "38": {
+  "name": "sad",
+  "artifact": "a4068291-1318-4ea7-b548-bfca2c7f164b",
+  "url": "https://claude.ai/artifact/MFmLarAVjQDHv5sLBXX4L2"
+ },
+ "39": {
+  "name": "az-zumar",
+  "artifact": "161e56f8-d378-4ec2-9c7b-4770ddcf7dde",
+  "url": "https://claude.ai/artifact/3jR4A8ZqtHf3zRxPoUyCvZ"
+ },
+ "40": {
+  "name": "ghafir",
+  "artifact": "0c2e752a-43fd-4618-b792-c031d126e5f3",
+  "url": "https://claude.ai/artifact/2WFCUJA2RqjBRtRzNHkefC"
+ },
+ "41": {
+  "name": "fussilat",
+  "artifact": "916b0a48-d3f3-49c1-9035-aab2c2367b8c",
+  "url": "https://claude.ai/artifact/JxVqwSNdqspJYaojqJxyLw"
+ },
+ "42": {
+  "name": "ash-shura",
+  "artifact": "3dfc1f73-ebc3-49f2-b085-006f4a870a16",
+  "url": "https://claude.ai/artifact/8ewaKjpSTGcaRS3tosXYiZ"
+ },
+ "43": {
+  "name": "az-zukhruf",
+  "artifact": "779eb1b1-9d5e-4056-83fa-1e2e0e8a2f50",
+  "url": "https://claude.ai/artifact/FmjEWjXvGKpY3suSNPg2dm"
+ },
+ "44": {
+  "name": "ad-dukhan",
+  "artifact": "f4ab1f6d-01ee-4543-8564-867c33cba0aa",
+  "url": "https://claude.ai/artifact/XDLXvSXpBCyVBGBLLbd91j"
+ },
+ "45": {
+  "name": "al-jathiyah",
+  "artifact": "1879d961-2301-4afd-a219-92ae7c08c687",
+  "url": "https://claude.ai/artifact/42JM2Qu6Gz8Gy51wnanJeA"
+ },
+ "46": {
+  "name": "al-ahqaf",
+  "artifact": "cae6b38a-c76a-46a4-8c10-7a62d478f8f4",
+  "url": "https://claude.ai/artifact/S4CN8f8uoft7dz98wDBfDM"
+ },
+ "47": {
+  "name": "muhammad",
+  "artifact": "a0095396-f452-4219-8591-b6cd9f092126",
+  "url": "https://claude.ai/artifact/LmCJcNbKH6zbq7tcYraJub"
+ },
+ "48": {
+  "name": "al-fath",
+  "artifact": "3bb24f53-1d9f-45bc-bff0-9dbd8f63007d",
+  "url": "https://claude.ai/artifact/8NYzwZyrE26y7eoKZf64Qt"
+ },
+ "49": {
+  "name": "al-hujurat",
+  "artifact": "2f16d7d4-98aa-4ab2-a01f-84d0c503725c",
+  "url": "https://claude.ai/artifact/6pFv9zCAX68oHhQWxPaLTd"
+ },
+ "50": {
+  "name": "qaf",
+  "artifact": "2ca28a01-22af-49e9-b124-78ff51a349df",
+  "url": "https://claude.ai/artifact/6WgPm9YVN8kMNKoZ1jqter"
+ },
+ "51": {
+  "name": "adh-dhariyat",
+  "artifact": "0dfea7df-286b-4c2c-8c2a-105769d1e9e9",
+  "url": "https://claude.ai/artifact/2jES9dAVnMQHyUiMoG6s52"
+ },
+ "52": {
+  "name": "at-tur",
+  "artifact": "96d61157-e4c2-445e-ae64-5f04cd0bed79",
+  "url": "https://claude.ai/artifact/KdJX5AtpJJ24urUL9HSC8p"
+ },
+ "53": {
+  "name": "an-najm",
+  "artifact": "96296f5b-7d98-4b59-aa3b-8cf562fe2459",
+  "url": "https://claude.ai/artifact/KYUPrtsxUf37jcZRvwtD1r"
+ },
+ "54": {
+  "name": "al-qamar",
+  "artifact": "ef6dafdf-36d0-4f83-8f32-d2eb18ce3af9",
+  "url": "https://claude.ai/artifact/WZoqdYYL94XLASrDVQNBuJ"
+ },
+ "55": {
+  "name": "ar-rahman",
+  "artifact": "f46eed2d-12cf-4b4d-8db8-7990e04f12fb",
+  "url": "https://claude.ai/artifact/XBerbCiT3oXuuGg7TBxeFc"
+ },
+ "56": {
+  "name": "al-waqiah",
+  "artifact": "12cb2388-a2ae-4033-8788-f6fb21d1bedc",
+  "url": "https://claude.ai/artifact/3KbqyZKSAsbAPUjEXF2ruh"
+ },
+ "57": {
+  "name": "al-hadid",
+  "artifact": "c62eb848-b521-4301-b8e1-76cf6052af91",
+  "url": "https://claude.ai/artifact/RUQDoF6Uz1kZ3S5izigny6"
+ },
+ "58": {
+  "name": "al-mujadilah",
+  "artifact": "8010b4b2-7cd9-4f6e-9290-4d68173e72e8",
+  "url": "https://claude.ai/artifact/GpDSjux1uR38Rg7Pw8AMm9"
+ },
+ "59": {
+  "name": "al-hashr",
+  "artifact": "617018bf-64cd-4494-b9ca-51fa74f18777",
+  "url": "https://claude.ai/artifact/D2roGn4XXD6YCR8NdeCezJ"
+ },
+ "60": {
+  "name": "al-mumtahanah",
+  "artifact": "fb2f6f37-95bb-4448-9817-85e645758913",
+  "url": "https://claude.ai/artifact/Y21duwbgzTatbSj67HdwkW"
+ },
+ "61": {
+  "name": "as-saff",
+  "artifact": "59ad59ec-c354-4668-aab9-0bfd44070cf4",
+  "url": "https://claude.ai/artifact/C5Gz7aE2j57pMSnjhyYv67"
+ },
+ "62": {
+  "name": "al-jumuah",
+  "artifact": "fe934c1d-78ad-471b-93d5-12536f174423",
+  "url": "https://claude.ai/artifact/YSHtDwUxAu7MuJbXtgcX3p"
+ },
+ "63": {
+  "name": "al-munafiqun",
+  "artifact": "9fe4e2ed-f735-41a4-a78c-dc003305b719",
+  "url": "https://claude.ai/artifact/LkBB5Uwci9HzU9i5DW4zu6"
+ },
+ "64": {
+  "name": "at-taghabun",
+  "artifact": "180ab1ba-cca4-4cce-a5ad-8ff4aec662ee",
+  "url": "https://claude.ai/artifact/3yBym62Xnh6GroTmy1QLMb"
+ },
+ "65": {
+  "name": "at-talaq",
+  "artifact": "792159a3-80cd-4350-8f53-dfcc94af4524",
+  "url": "https://claude.ai/artifact/FxYeNoM8sRqWPJggqDa6ro"
+ },
+ "66": {
+  "name": "at-tahrim",
+  "artifact": "82180639-09d0-4286-8c76-ffd1ce8cd68b",
+  "url": "https://claude.ai/artifact/H4k831mUxjJCK721QGpVsY"
+ },
+ "67": {
+  "name": "al-mulk",
+  "artifact": "9c983321-eb42-4249-8cd6-f492962e73dc",
+  "url": "https://claude.ai/artifact/LLYXyeB7FtSCJcCMan5obZ"
+ },
+ "68": {
+  "name": "al-qalam",
+  "artifact": "497670f6-f03e-4ab2-9eac-b419f6284340",
+  "url": "https://claude.ai/artifact/A59U7V2njdXHjnrSwNmdiw"
+ },
+ "69": {
+  "name": "al-haqqah",
+  "artifact": "f2de4a34-78fd-4132-85f9-533218872316",
+  "url": "https://claude.ai/artifact/WzSkxNs48Tq9y3HNk5TybK"
+ },
+ "70": {
+  "name": "al-maarij",
+  "artifact": "b91dd98d-4fc6-4af3-a560-5f707c5acf9d",
+  "url": "https://claude.ai/artifact/PrpdgggzR1DxduuXgNS4YL"
+ },
+ "71": {
+  "name": "nuh",
+  "artifact": "0583247a-9f8d-4fb5-b5c3-e810929055f1",
+  "url": "https://claude.ai/artifact/1gUohAPpofFAVd9nkAaiZN"
+ },
+ "72": {
+  "name": "al-jinn",
+  "artifact": "8680f6b0-e96f-448a-b968-5f330120723d",
+  "url": "https://claude.ai/artifact/HcL1Nd66wkZ5umQLKD9Tzk"
+ },
+ "73": {
+  "name": "al-muzzammil",
+  "artifact": "7400e8cf-f517-4278-8215-96701565ec0c",
+  "url": "https://claude.ai/artifact/FKpzw2cL7zgBG2nympRmrK"
+ },
+ "74": {
+  "name": "al-muddaththir",
+  "artifact": "09272137-d32e-4e2a-86fb-4c4902c3350c",
+  "url": "https://claude.ai/artifact/28Z72PmsimMvCPu9ocWurj"
+ },
+ "75": {
+  "name": "al-qiyamah",
+  "artifact": "d3e54fa7-b441-4ba5-a37a-78fde679ed7a",
+  "url": "https://claude.ai/artifact/TAciehVChPax1R2dXYr3wX"
+ },
+ "76": {
+  "name": "al-insan",
+  "artifact": "45dc4ccc-5c43-4145-8b8f-5ad81f876f76",
+  "url": "https://claude.ai/artifact/9dM9RrJaAAAVEkLa8yPAvZ"
+ },
+ "77": {
+  "name": "al-mursalat",
+  "artifact": "ac4d3985-d772-4825-bc7f-e5c22b571d33",
+  "url": "https://claude.ai/artifact/NH3HwRALLTFn2fuqyBbVL6"
+ },
+ "78": {
+  "name": "an-naba",
+  "artifact": "0b23e798-2497-4300-be67-14a8089c10a3",
+  "url": "https://claude.ai/artifact/2Nng29Z7XxaXRb4rJwtzgJ"
+ },
+ "79": {
+  "name": "an-naziat",
+  "artifact": "90797057-9859-4371-8a8b-035690b8cf8e",
+  "url": "https://claude.ai/artifact/JqjooEXsvaTkJ46zdsd461"
+ },
+ "80": {
+  "name": "abasa",
+  "artifact": "5d1fe944-2d89-4acc-8870-6b3b4fcc444b",
+  "url": "https://claude.ai/artifact/CVy5dJ4tFGYcDUyBPZUzSe"
+ },
+ "81": {
+  "name": "at-takwir",
+  "artifact": "0a262784-a518-48d3-80ae-35ef06c8d46f",
+  "url": "https://claude.ai/artifact/2FgvVGcEYPCmwQdiWn8bnn"
+ },
+ "82": {
+  "name": "al-infitar",
+  "artifact": "5098a3b5-4194-4dea-9960-33688ff085de",
+  "url": "https://claude.ai/artifact/AxEmV5PHksPCETCoSZFFTs"
+ },
+ "83": {
+  "name": "al-mutaffifin",
+  "artifact": "34158e7d-6dfa-4ab2-8582-4bb32a5f15e8",
+  "url": "https://claude.ai/artifact/7S2qPPXKwa5XCNbaiE5D51"
+ },
+ "84": {
+  "name": "al-inshiqaq",
+  "artifact": "2fc13f58-bd8e-464c-9d28-19c4630fc1e6",
+  "url": "https://claude.ai/artifact/6u2ReGQisLFt92H6MoEdYh"
+ },
+ "85": {
+  "name": "al-buruj",
+  "artifact": "528c5bd5-4382-4fa8-bedb-ac7ac66b7084",
+  "url": "https://claude.ai/artifact/BCDeDHkrCttQPjXjpezk75"
+ },
+ "86": {
+  "name": "at-tariq",
+  "artifact": "e2a8d7f2-a7ac-4070-874a-4ba395b4c6d7",
+  "url": "https://claude.ai/artifact/UzMchzqZBvwkhgrdrF3erz"
+ },
+ "87": {
+  "name": "al-ala",
+  "artifact": "66c28ee3-b40d-4612-98c1-2c5e4f6cbf45",
+  "url": "https://claude.ai/artifact/DgycPNLFUEJqC4mDJEG9BS"
+ },
+ "88": {
+  "name": "al-ghashiyah",
+  "artifact": "5a869e63-2aa9-47e1-a643-047e1c268435",
+  "url": "https://claude.ai/artifact/CBMY6146EHr5AvPsaKUk8U"
+ },
+ "89": {
+  "name": "al-fajr",
+  "artifact": "160a8e43-1689-4561-a332-dd590aee1e3a",
+  "url": "https://claude.ai/artifact/3irxCUf9qVHVcWjCcV97DB"
+ },
+ "90": {
+  "name": "al-balad",
+  "artifact": "c8c59ca8-334f-40fb-8161-122b871d9608",
+  "url": "https://claude.ai/artifact/RnwsRZs8yPknARkpmrKen3"
+ },
+ "91": {
+  "name": "ash-shams",
+  "artifact": "9b1b3ac5-1e63-45c7-a319-644e77af014e",
+  "url": "https://claude.ai/artifact/L9tMEdJkKs9UoXNsawUwGR"
+ },
+ "92": {
+  "name": "al-layl",
+  "artifact": "6ddd1811-e6f1-44bf-9ddb-411d36eefa40",
+  "url": "https://claude.ai/artifact/EZrUd13HtwLWRQiJQfAiW3"
+ },
+ "93": {
+  "name": "ad-duha",
+  "artifact": "ab984654-a91a-4a67-bfde-b468478eaf17",
+  "url": "https://claude.ai/artifact/NByfxZg7xSYuXTzCY1asZ8"
+ },
+ "94": {
+  "name": "ash-sharh",
+  "artifact": "bf9e04a1-fd43-4fac-8d94-75e63530e07c",
+  "url": "https://claude.ai/artifact/QfP1iu15QAZDU15vkN1scP"
+ },
+ "95": {
+  "name": "at-tin",
+  "artifact": "ff2b1269-e83d-4759-9848-38fe79733e9d",
+  "url": "https://claude.ai/artifact/YWYAPHFuecao5caE9SP8gC"
+ },
+ "96": {
+  "name": "al-alaq",
+  "artifact": "0344cd22-d4b4-4e52-abbc-b6bfa9dfc131",
+  "url": "https://claude.ai/artifact/1QQqyPoCd9RpctpyPexntg"
+ },
+ "97": {
+  "name": "al-qadr",
+  "artifact": "e2ec0560-346c-44f2-bd07-255930b6b5b8",
+  "url": "https://claude.ai/artifact/V2Ed4q2PDZhxvyK732k5tK"
+ },
+ "98": {
+  "name": "al-bayyinah",
+  "artifact": "60efe22d-8142-4c18-a852-830dbdaae574",
+  "url": "https://claude.ai/artifact/CyGkacQQ9h6PaGEiYCGatT"
+ },
+ "99": {
+  "name": "az-zalzalah",
+  "artifact": "e02e325f-12d7-4ab8-a980-308cc451d02e",
+  "url": "https://claude.ai/artifact/UgboNJGURk8c6W2wS87jKs"
+ },
+ "100": {
+  "name": "al-adiyat",
+  "artifact": "2b6e9c94-9946-4f88-b9a4-8298b4a718b6",
+  "url": "https://claude.ai/artifact/6N4jPLCPvzVkshE7NHNk6Z"
+ },
+ "101": {
+  "name": "al-qariah",
+  "artifact": "f790ed52-0e26-4125-81d9-791cfc82ce28",
+  "url": "https://claude.ai/artifact/Xa6EKCdKjCJaXmjq8493qq"
+ },
+ "102": {
+  "name": "at-takathur",
+  "artifact": "4a48c087-a536-41a0-abe1-97839b3acb1b",
+  "url": "https://claude.ai/artifact/AB2jNFFXPxRzRgWxYEtQsc"
+ },
+ "103": {
+  "name": "al-asr",
+  "artifact": "60c71c28-ddee-49b0-bfa2-0711eb61fd7d",
+  "url": "https://claude.ai/artifact/Cx8bD8gAeTbmGH5SEZSsYg"
+ },
+ "104": {
+  "name": "al-humazah",
+  "artifact": "a8c89f4a-3d8b-48bc-9501-074f1cfcf61d",
+  "url": "https://claude.ai/artifact/MqqvN8UvdoYY4oP9iu9o7i"
+ },
+ "105": {
+  "name": "al-fil",
+  "artifact": "89e8b0e8-7950-4a33-b0b1-de50de25f6ca",
+  "url": "https://claude.ai/artifact/J2iXPeNoD1nYo3LnYCE8TK"
+ },
+ "106": {
+  "name": "quraysh",
+  "artifact": "f6ef16ce-4e89-435a-aaa6-cae2144b9591",
+  "url": "https://claude.ai/artifact/XVZd3nxKXhGts8BUSA3Nnk"
+ },
+ "107": {
+  "name": "al-maun",
+  "artifact": "6d93a765-704c-43f2-8915-51e3dffe139a",
+  "url": "https://claude.ai/artifact/EXoJrXYCaVkh7FsjJi8Fbf"
+ },
+ "108": {
+  "name": "al-kawthar",
+  "artifact": "d82a6140-4b46-4ed2-a16a-a88a6e9d038a",
+  "url": "https://claude.ai/artifact/ThCQ426R1JBkApYbM6TGRX"
+ },
+ "109": {
+  "name": "al-kafirun",
+  "artifact": "1cf471a7-69ed-4b95-8788-59bd91fe802b",
+  "url": "https://claude.ai/artifact/4aNszpUEAA8nQskD6SN7XG"
+ },
+ "110": {
+  "name": "an-nasr",
+  "artifact": "e5dd72d6-c178-4a34-914b-3211b4ae83eb",
+  "url": "https://claude.ai/artifact/VPKBNxJjJHtf4qurbXEJYS"
+ },
+ "111": {
+  "name": "al-masad",
+  "artifact": "69059f71-8773-45c9-b048-9a793ca6adcc",
+  "url": "https://claude.ai/artifact/DyBEesN4vxzCCvHoP1yVpw"
+ },
+ "112": {
+  "name": "al-ikhlas",
+  "artifact": "cb554160-8f39-4126-9f13-5afe8742c48c",
+  "url": "https://claude.ai/artifact/S7HkrECvpBooGcJ8kxHLfu"
+ },
+ "113": {
+  "name": "al-falaq",
+  "artifact": "a11fc218-0d29-4d92-90cb-b577ed6d1862",
+  "url": "https://claude.ai/artifact/Ltz71enSozkayREwK3Ecqo"
+ },
+ "114": {
+  "name": "an-nas",
+  "artifact": "e9ccc598-3122-4009-9641-9933292d713f",
+  "url": "https://claude.ai/artifact/VsViuWmuEuidt6s62RFfiE"
+ }
+}

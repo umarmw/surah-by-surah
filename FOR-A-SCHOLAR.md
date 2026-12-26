@@ -1,0 +1,97 @@
+# Points for a scholar to check
+
+Collected while the pages were written. "Left out" lists reports not used because our sources give no grading or call them weak.
+
+- **83 Al-Mutaffifin:** Makkan or Madinan; meaning of 'Illiyyin; seeing Allah (83:15, 83:23). 'Umar's Muwatta' report is marked ungraded.
+- **84 Al-Inshiqaq:** whether the prostration at 84:21 is obligatory (given neutrally).
+- **85 Al-Buruj:** Ibn Ishaq's Dhu Nuwas account, marked ungraded.
+- **86 At-Tariq:** 86:7, two readings of "backbone and ribs". Abu Talib report marked ungraded.
+- **87 Al-A'la:** 87:6-7, how the Prophet's ﷺ forgetting is explained.
+- **88 Al-Ghashiyah:** 88:22, Ibn Kathir also cites "I have been commanded to fight the people…"; the page leaves it out because the sources give little context. 88:3, Ibn 'Abbas's comment about the Christians is reported.
+- **89 Al-Fajr:** 89:22, Ma'arif calls "your Lord has come" allegorical; the page uses Ibn Kathir's "as He wills".
+- **90 Al-Balad:** 90:11, Al-Mukhtasar reads it differently from Saheeh International.
+- **92 Al-Layl:** Abu Bakr freeing the weak, labelled "No grading given". Left out: the Bilal report.
+- **93 Ad-Duha:** 93:7, "lost" explained as unaware. Left out: the dog report, the report blaming Khadijah.
+- **94 Ash-Sharh:** 94:2, wording on the Prophet's ﷺ "burden".
+- **95 At-Tin:** two views on "lowest of the low".
+- **96 Al-'Alaq:** Ma'arif calls the prostration compulsory; the page only says that the Prophet ﷺ prostrated.
+- **97 Al-Qadr:** the 'Isha and Fajr lesson, and the "mursal" wording. Left out: the Sha'ban view.
+- **98 Al-Bayyinah:** verses 1, 4 and 6 on the People of the Scripture; part of the "73 sects" hadith is used.
+- **99 Az-Zalzalah:** good deeds without faith; sinful believers not staying in Hell for ever.
+- **100 Al-'Adiyat:** the dawn raid note (100:3); Al-Wahidi's ungraded occasion report.
+- **101 Al-Qari'ah:** the two weighings.
+- **102 At-Takathur:** Qatadah's report naming some Jews.
+- **103 Al-'Asr:** At-Tabarani's report on how the Companions parted, marked ungraded.
+- **104 Al-Humazah:** 104:9, pillars or endless time.
+- **105 Al-Fil:** story details are history reports, some from Ibn Ishaq.
+- **107 Al-Ma'un:** Al-Wahidi's reports have no full chain. Left out: the name in one of them.
+- **108 Al-Kawthar:** different men are named as the one who insulted the Prophet ﷺ.
+- **109 Al-Kafirun:** abrogation and peace treaties; the bedtime report is marked ungraded.
+- **110 An-Nasr:** date of revelation.
+- **68 Al-Qalam:** 68:42, the Shin: the hadith first, then both views. Left out: the name of the man in 68:10-16.
+- **69 Al-Haqqah:** 69:17, the Throne. The ruku' report is marked ungraded.
+- **70 Al-Ma'arij:** 70:30 mentions female slaves. The An-Nadr report is marked ungraded.
+- **71 Nuh:** 71:25, Fire in the grave or in Hell.
+- **72 Al-Jinn:** different views on 72:16 and 72:19.
+- **73 Al-Muzzammil:** who the night prayer was obligatory for; where verse 20 was revealed; two ungraded recitation reports, marked.
+- **74 Al-Muddaththir:** 74:48, intercession; the Al-Walid report is marked ungraded.
+- **75 Al-Qiyamah:** 75:23, seeing Allah. Ungraded reports about 'Adiyy and Abu Jahl are marked.
+- **76 Al-Insan:** 76:3 and 76:30, human will and guidance; 76:8, meaning of "captive"; the report of 'Ali and the barley is marked ungraded.
+- **78 An-Naba:** "ages" (78:23) and "the Spirit" (78:38).
+- **79 An-Nazi'at:** "the last and the first" (79:25).
+- **80 'Abasa:** wording about the Prophet ﷺ and Ibn Umm Maktum; Al-Wahidi's report on how he welcomed him later has no chain.
+- **81 At-Takwir:** Ibn Kathir's view that it came before the Night Journey. Left out: rulings on abortion and birth control.
+- **63 Al-Munafiqun:** the Zayd and "son at the gate" stories are marked ungraded.
+- **64 At-Taghabun:** Ibn Kathir credits "Amazing is the believer" to both Al-Bukhari and Muslim; please confirm (it may be in Muslim only).
+- **65 At-Talaq:** 65:4, the waiting period of those who have not menstruated, as Ibn Kathir states it; differences on divorce rulings.
+- **66 At-Tahrim:** 66:1, the honey and Mariyah reports are both shown; 66:12, whether the "perfection" hadith includes Khadijah.
+- **49 Al-Hujurat:** 49:9, fighting between believers; 49:6, the background report Ma'arif calls authentic; apologising to someone you backbit.
+- **50 Qaf:** 50:16, two explanations of "closer".
+- **51 Adh-Dhariyat:** 51:47, "with strength"; the weak report on the oaths is labelled weak.
+- **53 An-Najm:** whether the Prophet ﷺ saw his Lord; 53:39 and reward reaching the dead.
+- **54 Al-Qamar:** two moon-splitting reports and the 'Id recitation are marked as ungraded; the header picture of the split moon.
+- **55 Ar-Rahman:** the jinn's reply, which At-Tirmidhi called gharib; revealed in Makkah, given as Al-Qurtubi's view.
+- **56 Al-Waqi'ah:** 56:79, touching the Quran, as Ma'arif reports the schools; 56:13-14, who the "former" and "later" peoples are.
+- **57 Al-Hadid:** 57:12-13, whether hypocrites first receive light.
+- **58 Al-Mujadilah:** 58:7, "with them" as His knowledge; loyalty and kindness; the 'Umar and 'Ali reports are ungraded; the opening quote, which Al-Bukhari records without a chain.
+- **59 Al-Hashr:** "Allah wondered or laughed", quoted without comment; the plot reports are ungraded.
+- **60 Al-Mumtahanah:** kindness to hostile people; Hatib is named.
+- **62 Al-Jumu'ah:** which call stops trade; the ungraded report that the sermon once came after the prayer.
+- **40 Ghafir:** 40:46 and punishment in the grave; 40:28, who the believer was (only the well-known view is shown); 40:51.
+- **41 Fussilat:** 41:7, the meaning of zakah; 41:53; the 'Utbah story is marked ungraded. Left out: reports on the weekdays of creation.
+- **42 Ash-Shura:** 42:23, love for kinship; 42:30, hardship and sins; 42:40.
+- **43 Az-Zukhruf:** 43:61, 'Isa and the Hour; where it was revealed.
+- **27 An-Naml:** Sulayman and the Queen (marriage reports), who brought the throne, and the wording on Lut's people.
+- **28 Al-Qasas:** Musa's blow and seeking forgiveness (28:16); who the father of the two women was.
+- **29 Al-'Ankabut:** 29:46, arguing in the best way (Al-Mukhtasar's note on fighting is left out); 29:40, which people were struck by stones.
+- **30 Ar-Rum:** the date of the Roman victory; 30:39, the meaning of "riba" here.
+- **36 Ya-Sin:** 36:38, the sun beneath the Throne; the night-recitation reports are graded only as Ibn Kathir gives them; "heart of the Quran" is marked ungraded.
+- **37 As-Saffat:** 37:89, "I am ill"; whether the son was Isma'il or Ishaq (both views shown).
+- **38 Sad:** 38:75, "My Hands"; 38:44, the bundle; the prostration verse. The tales about Dawud and the ring are named only as rejected.
+- **39 Az-Zumar:** 39:67.
+- **44 Ad-Dukhan:** 44:10, the smoke, and 44:16, the "greatest assault" (both views shown). No place of revelation is given.
+- **45 Al-Jathiyah:** 45:14, whether it was abrogated; 45:24 and the hadith on time.
+- **46 Al-Ahqaf:** 46:15, the pregnancy-months report, marked ungraded.
+- **47 Muhammad:** 47:4, captives; 47:19, the "sin" wording (follows Ma'arif); 47:35.
+- **48 Al-Fath:** 48:2, the "sin" wording (follows Ma'arif).
+- **31 Luqman:** 31:6 and singing; 31:34 and knowledge of the womb.
+- **32 As-Sajdah:** 32:16, which prayer is meant.
+- **33 Al-Ahzab:** Zayd and adoption (the attraction reports are left out); Banu Qurayzah; 33:33; 33:50 to 52 (outline only); 33:59.
+- **34 Saba:** 34:13, statues; the story of rats and the dam, shown as a report.
+- **35 Fatir:** 35:32, "those who wrong themselves", and who "the warner" is (differing views shown).
+- **19 Maryam:** 19:71, passing over the Fire; 19:24, who called to Maryam.
+- **20 Ta-Ha:** 20:5, the Throne; the wording on Adam at 20:121.
+- **21 Al-Anbiya:** 21:30, 21:87 (Yunus) and 21:105.
+- **22 Al-Hajj:** 22:40, 22:52 (the page says only that Ibn Kathir finds no sound chain for the story), and the prostration at 22:77.
+- **8 Al-Anfal:** 8:12, "strike upon the necks"; whether 8:16 was only for Badr; 8:39, fitnah (both views shown); 8:56-57, treaty-breakers; 8:67-71, prisoners (the consultation report is marked ungraded).
+- **10 Yunus:** 10:3, the Throne; 10:83, the youths; 10:87, the qiblah; whether Yunus's people were an exception.
+- **16 An-Nahl:** denying faith under force; 16:126, its occasion and whether it was abrogated; the earlier verse on intoxicants.
+- **17 Al-Isra:** retaliation; where 17:85 was revealed.
+- **18 Al-Kahf:** a mosque over the cave; the killing of the boy; the Friday recitation hadith.
+- **23 Al-Mu'minun:** whether prayer without focus is valid; the meaning of zakah in 23:4.
+- **24 An-Nur:** the punishments and the four-witness rule; 24:31, what may show; the testimony of someone who accused falsely; the account of the slander against 'A'ishah.
+- **25 Al-Furqan:** where it was revealed; 25:70, how bad deeds become good ones.
+- **11 Hud:** 11:46, Nuh's son; 11:107-108, "except what your Lord should will"; 11:113.
+- **13 Ar-Ra'd:** 13:2, 13:11 and 13:39.
+- **14 Ibrahim:** the account of Hajar, and the timing of the prayer in 14:37.
+- **15 Al-Hijr:** the Prophet ﷺ passing Al-Hijr (the source names no collector).
