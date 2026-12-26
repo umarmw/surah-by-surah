@@ -4,10 +4,45 @@
   "artifact": "c18c2567-0e8c-43bc-9fb9-53a7b942454d",
   "url": "https://claude.ai/artifact/QuCpEedsE4TauA5sAzoSXW"
  },
+ "2": {
+  "name": "al-baqarah",
+  "artifact": "d4f9730d-a17a-45a9-975e-40f9a5062229",
+  "url": "https://claude.ai/artifact/TJLoDFLFQ94JV5fVQ8ectQ"
+ },
+ "3": {
+  "name": "ali-imran",
+  "artifact": "2b0e210e-0c7f-41a4-8e7e-f38f9048bc5d",
+  "url": "https://claude.ai/artifact/6KNAzz5EzEvwB5CqLug3wa"
+ },
+ "4": {
+  "name": "an-nisa",
+  "artifact": "8229e958-b70a-4791-b81f-dee8eeade599",
+  "url": "https://claude.ai/artifact/H5F9UdAjyKT6JmWcjZVohr"
+ },
+ "5": {
+  "name": "al-maidah",
+  "artifact": "c4279dec-3f72-4429-817b-3538a40410b8",
+  "url": "https://claude.ai/artifact/RDstnQFuJMQo5Z4oX9oCMu"
+ },
+ "6": {
+  "name": "al-anam",
+  "artifact": "b53aa932-ad17-4379-96a9-42a11c3cce0f",
+  "url": "https://claude.ai/artifact/PNynBDXzggz8hzqAXy4h34"
+ },
+ "7": {
+  "name": "al-araf",
+  "artifact": "4fcef48e-57d1-46e3-bf97-6bda2fcba4ce",
+  "url": "https://claude.ai/artifact/ArbW7ohANvYkwFfpbWqhDf"
+ },
  "8": {
   "name": "al-anfal",
   "artifact": "c111e290-2ea3-4082-b43c-ec3d592e24bb",
   "url": "https://claude.ai/artifact/QqnRie9xYX5h2xwD4saocn"
+ },
+ "9": {
+  "name": "at-tawbah",
+  "artifact": "6b5fa660-3ca6-4487-9925-7d665d918522",
+  "url": "https://claude.ai/artifact/EG281h53dGB51bEB4zkFTX"
  },
  "10": {
   "name": "yunus",
@@ -23,6 +58,21 @@
   "name": "yusuf",
   "artifact": "e693df1f-528c-4095-9501-973bc7bef270",
   "url": "https://claude.ai/artifact/VURBzSVgbNUPkdf7ScyTb5"
+ },
+ "13": {
+  "name": "ar-rad",
+  "artifact": "0c870f89-2997-4ae8-bb27-9187b002f542",
+  "url": "https://claude.ai/artifact/2YiyHJwTXDvFhSdPZWHuvZ"
+ },
+ "14": {
+  "name": "ibrahim",
+  "artifact": "32fc9857-7353-4d6a-b720-53ac8f8edbb2",
+  "url": "https://claude.ai/artifact/7JAvtYTnvM3pTxgn1T8Ewj"
+ },
+ "15": {
+  "name": "al-hijr",
+  "artifact": "69bba34f-8c2e-4477-b689-a0d60d6101ff",
+  "url": "https://claude.ai/artifact/E4Gasus9U7XTtr8xMo8mYJ"
  },
  "16": {
   "name": "an-nahl",
@@ -58,6 +108,26 @@
   "name": "al-hajj",
   "artifact": "88f6140f-ef94-4be3-b7ce-34ca1dc1257b",
   "url": "https://claude.ai/artifact/Huvr4uA64C5DEDZGfqdYux"
+ },
+ "23": {
+  "name": "al-muminun",
+  "artifact": "45b40441-a4d2-48e0-a871-14e84d7593bf",
+  "url": "https://claude.ai/artifact/9cDnBsfbE1NQQdGZqsSmPC"
+ },
+ "24": {
+  "name": "an-nur",
+  "artifact": "4868c3d7-9059-440f-a239-1cf00c1c36da",
+  "url": "https://claude.ai/artifact/9wbsigAGGsTLZT6s6qd3yb"
+ },
+ "25": {
+  "name": "al-furqan",
+  "artifact": "d43b7df6-5a6f-4037-af57-e639a9256f1f",
+  "url": "https://claude.ai/artifact/TD2ZWEuUXbigjx6d1bvSte"
+ },
+ "26": {
+  "name": "ash-shuara",
+  "artifact": "9a079d0b-c1c5-40dc-aff3-43908d0b79bf",
+  "url": "https://claude.ai/artifact/L2B7pNyQ8ui3qCWyb575re"
  },
  "27": {
   "name": "an-naml",

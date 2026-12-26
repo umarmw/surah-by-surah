@@ -16,6 +16,19 @@ tafsir. No personal reflections. If a grading or weakness is mentioned in the so
 
 `python3 tools/build.py --pdf` also exports posters. Edit files in `content/`, never the built pages.
 
+## Other tools
+
+| Command | What it does |
+|---|---|
+| `python3 tools/status.py` | Lists the surahs that are written, still to do, or have no private page yet |
+| `python3 tools/show.py` | Reads or searches the sources by verse |
+| `python3 tools/index.py` | Writes `index.html`, which links every surah in `pages.json` |
+| `tools/preview.sh` | Takes desktop and phone pictures of a page |
+
+`pages.json` holds the link of each surah's private page. `tools/WRITING.md` has the full writing rules, and
+`tools/blocks.py` with `template/example.py` shows a quicker way to write a page. `FOR-A-SCHOLAR.md` lists the points
+that most need a scholar's check.
+
 ## Macros
 
 | Write | Result |
@@ -33,7 +46,8 @@ Write `||` without the backslashes. Separate several pieces of evidence with `;`
 ## What the build checks
 
 It stops if quoted words are not in the named source, a verse does not exist, a source line has no evidence, a lesson
-has no quotation, or Arabic appears outside a `lang="ar"` element.
+has no quotation, Arabic appears outside a `lang="ar"` element, text is hard to read against its background, or a
+hadith from a collection that needs grading is used without one in a key section.
 
 It cannot tell whether a claim is a fair reading of its passage, notice a sentence that has no citation, or check the
 short Arabic names typed by hand. It does not grade hadith. A person needs to check those, ideally a scholar.

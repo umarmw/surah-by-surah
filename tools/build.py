@@ -85,6 +85,11 @@ class Page:
         if not m:
             sys.exit(f"{path.name}: must start with <!--{{ settings }}-->")
         self.meta, self.body = json.loads(m[1]), raw[m.end():]
+        # List a tafsir under Sources only if this page uses it.
+        for kind, listed, instead in ((r"wahidi", " and <b>Al-Wahidi, Asbab al-Nuzul:</b> English files", ": English file"),
+                                      (r"maarif", " and <b>Ma'arif al-Qur'an</b>, Mufti Muhammad Shafi:", ":")):
+            if not re.search(rf"\b{kind} \d+:\d+", self.body):
+                self.body = self.body.replace(listed, instead)
 
     def evidence(self, spec, where):
         found = EV.findall(spec)

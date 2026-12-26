@@ -27,7 +27,7 @@ for f in sorted((R / "content").glob("*.html")):
 
 page = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quran surah infographics</title>
+<title>The Quran, surah by surah</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Alegreya:wght@700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#10161f);--ink:light-dark(#15243a,#eef3fa);--soft:light-dark(#51607a,#b4c1d4);--line:light-dark(#cfd8e5,#33415a)}
@@ -57,8 +57,9 @@ CARDS
 <p>These are study aids drafted with AI. They have not been reviewed by a scholar.</p></footer>
 <script>
 const q=document.getElementById("q"),items=[...document.querySelectorAll("li")],none=document.getElementById("none");
+const bare=s=>s.replace(/[^\\p{L}\\d]/gu,"");
 q.addEventListener("input",()=>{const w=q.value.trim().toLowerCase();let n=0;
-for(const i of items){const f=i.dataset.find,hit=/^\\d+$/.test(w)?f.startsWith(w+" "):f.includes(w)||f.replace(/['-]/g,"").includes(w.replace(/['-]/g,""));i.hidden=!hit;n+=hit}none.hidden=n>0});
+for(const i of items){const f=i.dataset.find,hit=/^\\d+$/.test(w)?f.startsWith(w+" "):f.includes(w)||bare(w)!==""&&bare(f).includes(bare(w));i.hidden=!hit;n+=hit}none.hidden=n>0});
 </script></body></html>
 """
 count = "All 114 surahs." if len(cards) == 114 else f"{len(cards)} of 114 surahs so far."
