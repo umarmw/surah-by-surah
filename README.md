@@ -1,6 +1,6 @@
-# Quran infographics
+# Surah by Surah
 
-One web page per surah, built from checked sources.
+The Quran in 114 illustrated pages, one per surah, built from checked sources.
 
 ## The rule
 
@@ -23,9 +23,11 @@ tafsir. No personal reflections. If a grading or weakness is mentioned in the so
 | `python3 tools/status.py` | Lists the surahs that are written, still to do, or have no private page yet |
 | `python3 tools/show.py` | Reads or searches the sources by verse |
 | `python3 tools/index.py` | Writes `index.html`, which links every surah in `pages.json` |
+| `python3 tools/site.py` | Writes `dist/`, the public website, with the pages linked to each other. Netlify publishes this folder |
 | `tools/preview.sh` | Takes desktop and phone pictures of a page |
 
-`pages.json` holds the link of each surah's private page. `tools/WRITING.md` has the full writing rules, and
+`pages.json` holds the link of each surah's private page. The build uses it for the previous and next
+links, and makes the "On this page" menu from each page's headings, so don't write navigation by hand. `tools/WRITING.md` has the full writing rules, and
 `tools/blocks.py` with `template/example.py` shows a quicker way to write a page. `FOR-A-SCHOLAR.md` lists the points
 that most need a scholar's check.
 

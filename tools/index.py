@@ -27,7 +27,7 @@ for f in sorted((R / "content").glob("*.html")):
 
 page = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Quran, surah by surah</title>
+<title>Surah by Surah</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Alegreya:wght@700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#10161f);--ink:light-dark(#15243a,#eef3fa);--soft:light-dark(#51607a,#b4c1d4);--line:light-dark(#cfd8e5,#33415a)}
@@ -47,8 +47,8 @@ strong{display:block;font:700 21px/1.2 Alegreya,Georgia,serif}a:hover strong{tex
 .intro{display:block;color:var(--soft);margin-top:4px}
 #none{margin-block:24px}footer{color:var(--soft);border-top:1px solid var(--line)}footer p+p{margin-top:10px}
 </style></head><body>
-<header><h1>The Quran, surah by surah</h1>
-<p>COUNT One illustrated page for each: its subject, key verses, history, lessons and what it teaches about Allah, with sources.</p>
+<header><h1>Surah by Surah</h1>
+<p>COUNT Each page covers one surah of the Quran: its subject, key verses, history, lessons and what it teaches about Allah, with sources.</p>
 <label for="q">Find a surah by name, number or subject</label><input id="q" type="search" autocomplete="off"></header>
 <main><ul>
 CARDS
@@ -62,6 +62,6 @@ q.addEventListener("input",()=>{const w=q.value.trim().toLowerCase();let n=0;
 for(const i of items){const f=i.dataset.find,hit=/^\\d+$/.test(w)?f.startsWith(w+" "):f.includes(w)||bare(w)!==""&&bare(f).includes(bare(w));i.hidden=!hit;n+=hit}none.hidden=n>0});
 </script></body></html>
 """
-count = "All 114 surahs." if len(cards) == 114 else f"{len(cards)} of 114 surahs so far."
+count = "The Quran in 114 illustrated pages." if len(cards) == 114 else f"{len(cards)} of 114 surahs so far."
 (R / "index.html").write_text(page.replace("COUNT", count).replace("CARDS", "\n".join(cards)))
 print(f"index.html: {len(cards)} surahs linked")

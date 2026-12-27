@@ -74,7 +74,20 @@ q{quotes:none}header{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}header sv
 @media(max-width:900px){.six{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:20px}}
 @media(max-width:640px){.duo{grid-template-columns:minmax(0,1fr)}.six{grid-template-columns:repeat(2,minmax(0,1fr))}.need text{font-size:30px}}
 .les .do{border-radius:4px 16px 16px 16px}.les .do q,.les .do .qt{font:700 19px/1.35 Alegreya,serif;display:block}.les .do b{display:block;font-size:15px;margin-bottom:2px}
+html{scroll-padding-top:16px}
+nav{padding:0 max(5vw,16px,calc((100vw - 1180px)/2));background:var(--bg)}nav a,nav summary{color:var(--ink);font-weight:700;text-decoration:none;min-height:44px;display:flex;align-items:center;cursor:pointer}nav a:hover,nav summary:hover{text-decoration:underline}
+nav a:focus-visible,nav summary:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:4px}nav i{font-style:normal}
+.navpair a{gap:10px}.navpair .navnext{margin-left:auto;text-align:right}.navpair small{font-size:14px;font-weight:500;color:var(--soft)}
+.navtop{display:flex;align-items:center;gap:0 26px;position:relative;z-index:2;padding-block:4px}.navtop .navpair{display:flex;gap:26px;margin-left:auto}.navtop .navpair small{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.navtop summary::after{content:"";width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);margin-left:9px}.navtop summary{list-style:none}.navtop summary::-webkit-details-marker{display:none}
+.navtop details ul{position:absolute;top:100%;left:max(5vw,16px,calc((100vw - 1180px)/2));right:max(5vw,16px,calc((100vw - 1180px)/2));max-width:760px;columns:2;column-gap:32px;background:var(--bg);border:1px solid var(--line);border-radius:0 0 14px 14px;padding:10px 20px 14px;box-shadow:0 14px 30px #00000038}
+.navtop details li{break-inside:avoid}.navtop details a{font-weight:500;line-height:1.25;padding-block:6px}
+.navend{border-top:1px solid var(--line);padding-block:26px}.navend .navpair{display:flex;gap:20px;justify-content:space-between}.navend .navpair a{font:700 clamp(21px,3vw,28px)/1.15 Alegreya,serif;gap:14px}.navend small{display:block;font-family:"Alegreya Sans",Candara,sans-serif;margin-bottom:3px}
+.navend p{display:flex;gap:28px;justify-content:center;margin-top:12px}
+@media(max-width:640px){.navtop{flex-wrap:wrap;justify-content:space-between}.navtop .navpair{width:100%;margin:0;border-top:1px solid var(--line)}.navtop details ul{columns:auto;top:49px;max-height:70vh;overflow-y:auto}.navtop .navpair{justify-content:space-between}}
+@media print{nav{display:none}}
 </style></head><body>
+<nav class="navtop" id="top" aria-label="Surah by Surah"><a href="https://claude.ai/artifact/9nophwKPmLi8idxeUnKPCP">All surahs</a><details><summary>On this page</summary><ul><li><a href="#part-1">It is a conversation, and Allah answers</a></li><li><a href="#part-2">We praise Him</a></li><li><a href="#part-3">We commit to Him</a></li><li><a href="#part-4">We ask Him</a></li><li><a href="#part-5">The greatness of Allah in five names</a></li><li><a href="#part-6">One straight path, two ways to lose it</a></li><li><a href="#part-7">When it was revealed</a></li><li><a href="#part-8">Why it holds such a high place</a></li><li><a href="#part-9">Five lessons to live by</a></li><li><a href="#part-10">Where the Quran picks it up again</a></li><li><a href="#part-11">Ameen: "O Allah, accept our prayer"</a></li><li><a href="#part-12">Sources</a></li></ul></details><div class="navpair"><a class="navnext" href="https://claude.ai/artifact/TJLoDFLFQ94JV5fVQ8ectQ"><span><small>Next</small> 2. Al-Baqarah</span><i aria-hidden="true">→</i></a></div></nav>
 <header class="door"><div>
 <p class="name" lang="ar">الفاتحة</p>
 <h1>Al-Fatihah, The Opening</h1>
@@ -93,23 +106,23 @@ q{quotes:none}header{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}header sv
 </header>
 <section class="facts"><div><b>7</b><span>verses, by agreement of the scholars</span></div><div><b>Makkan</b><span>in the majority view</span></div><div><b>1st</b><span>surah in the order of the Quran</span></div><div><b>Every rak'ah</b><span>of prayer includes it</span></div></section>
 
-<section style="padding-bottom:28px"><h2>It is a conversation, and Allah answers</h2>
+<section style="padding-bottom:28px"><h2 id="part-1">It is a conversation, and Allah answers</h2>
 <p style="max-width:66ch">In a hadith in Sahih Muslim, the Prophet ﷺ tells us that Allah has divided this prayer into two halves, between Himself and His servant. The white boxes show His reply to each part as we recite it.<span class="src">Hadith of Abu Hurayrah, Sahih Muslim, quoted in Ibn Kathir on 1:5</span></p></section>
 
-<section class="grp on" style="background:var(--blue)"><div class="side"><h3>We praise Him</h3><p>Who Allah is, before we ask for anything.</p></div><ol>
+<section class="grp on" style="background:var(--blue)"><div class="side"><h3 id="part-2">We praise Him</h3><p>Who Allah is, before we ask for anything.</p></div><ol>
 <li class="v"><p class="ar" lang="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p><div><p class="tr"><span class="no">1.</span> In the name of Allāh, the Entirely Merciful, the Especially Merciful.</p><p>We begin by seeking Allah's help through His name. His mercy surrounds everything.</p><span class="src">Al-Mukhtasar 1:1</span></div><p style="font-size:16px">The hadith begins its replies at verse 2. Scholars differ on whether this line is counted as a verse of the surah. The standard numbering used here counts it.</p></li>
 <li class="v"><p class="ar" lang="ar">ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ</p><div><p class="tr"><span class="no">2.</span> [All] praise is [due] to Allāh, Lord of the worlds -</p><p>Whoever praises anything in this world is, in the end, praising Allah who made it.</p><span class="src">Ma'arif al-Qur'an 1:2</span></div><p class="say"><b>Allah says</b>“My servant has praised Me.”</p></li>
 <li class="v"><p class="ar" lang="ar">ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</p><div><p class="tr"><span class="no">3.</span> The Entirely Merciful, the Especially Merciful,</p><p>Nothing compels Him to care for creation. He does so out of His own mercy.</p><span class="src">Ma'arif al-Qur'an 1:3</span></div><p class="say"><b>Allah says</b>“My servant has praised Me.”</p></li>
 <li class="v"><p class="ar" lang="ar">مَـٰلِكِ يَوْمِ ٱلدِّينِ</p><div><p class="tr"><span class="no">4.</span> Sovereign of the Day of Recompense.</p><p>Everyone will be raised and repaid for what they did. On that Day, nobody else can claim to own anything.</p><span class="src">Al-Mukhtasar 1:4, Ibn Kathir 1:4</span></div><p class="say"><b>Allah says</b>“My servant has glorified Me.”</p></li></ol></section>
 
-<section class="grp on" style="background:var(--red)"><div class="side"><h3>We commit to Him</h3><p>This verse is both praise and prayer.</p><p>Some early Muslims called Al-Fatihah the secret of the Quran, and this verse the secret of Al-Fatihah.</p><span class="src">Ibn Kathir 1:5</span></div><ol>
+<section class="grp on" style="background:var(--red)"><div class="side"><h3 id="part-3">We commit to Him</h3><p>This verse is both praise and prayer.</p><p>Some early Muslims called Al-Fatihah the secret of the Quran, and this verse the secret of Al-Fatihah.</p><span class="src">Ibn Kathir 1:5</span></div><ol>
 <li class="v"><p class="ar" lang="ar" style="font-size:clamp(33px,5vw,50px)">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ</p><div><p class="tr" style="font-size:26px"><span class="no">5.</span> It is You we worship and You we ask for help.</p><p>Worship is for Allah alone, and so is our reliance, in every matter of this life and the next.</p><span class="src">Al-Mukhtasar 1:5, Ma'arif al-Qur'an 1:5</span></div><p class="say"><b>Allah says</b>“This is between Me and My servant, and My servant shall have what he asked.”</p></li></ol></section>
 
-<section class="grp on" style="background:var(--teal)"><div class="side"><h3>We ask Him</h3><p>Allah Himself teaches us what to ask for.</p></div><ol>
+<section class="grp on" style="background:var(--teal)"><div class="side"><h3 id="part-4">We ask Him</h3><p>Allah Himself teaches us what to ask for.</p></div><ol>
 <li class="v"><p class="ar" lang="ar">ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ</p><div><p class="tr"><span class="no">6.</span> Guide us to the straight path -</p><p>Show us the way, make it easy, and keep us firm on it.</p><span class="src">Al-Mukhtasar 1:6</span></div><p class="say"><b>Allah says, of verses 6 and 7</b>“This is for My servant, and My servant shall have what he asked.”</p></li>
 <li class="v"><p class="ar" lang="ar">صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ</p><div style="grid-column:1/-1"><p class="tr"><span class="no">7.</span> The path of those upon whom You have bestowed favor, not of those who have earned [Your] anger or of those who are astray.</p><p>The path of those Allah has guided, and not of those who earned His anger or lost their way.</p><span class="src">Al-Mukhtasar 1:7</span></div></li></ol></section>
 
-<section><h2>The greatness of Allah in five names</h2><p class="lead">Ibn Kathir says that the surah praises Allah by mentioning His most beautiful names and most high attributes.</p>
+<section><h2 id="part-5">The greatness of Allah in five names</h2><p class="lead">Ibn Kathir says that the surah praises Allah by mentioning His most beautiful names and most high attributes.</p>
 <ul class="names">
 <li><span class="n" lang="ar">الله</span><h3>Allah</h3><p>His proper name, belonging to Him alone. All worship is due to Him.</p><span class="src">1:1, 1:2. Saheeh International note</span></li>
 <li><span class="n" lang="ar">الرب</span><h3>Ar-Rabb, the Lord</h3><p>He nurtures every created thing, stage by stage, towards its completion.</p><span class="src">1:2. Ma'arif al-Qur'an</span></li>
@@ -119,23 +132,23 @@ q{quotes:none}header{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}header sv
 <ol class="time"><li><b>Our past</b>He created us from nothing.</li><li><b>Our present</b>He sustains us now.</li><li><b>Our future</b>He alone can help us on the Last Day.</li></ol>
 <p style="margin-top:16px;max-width:66ch">We depend on Allah in all three, and this leads to verse 5: He alone deserves our worship.<span class="src">Ma'arif al-Qur'an 1:5</span></p></section>
 
-<section style="background:var(--tint)"><h2>One straight path, two ways to lose it</h2><p class="lead">Ibn Kathir says that the path of the believers is to know the truth and to live by it.</p>
+<section style="background:var(--tint)"><h2 id="part-6">One straight path, two ways to lose it</h2><p class="lead">Ibn Kathir says that the path of the believers is to know the truth and to live by it.</p>
 <div class="paths"><svg viewBox="0 0 1000 250" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M500 235C500 150 170 190 165 30" stroke="#bd321f" stroke-width="16" stroke-dasharray="2 27"/><path d="M500 235C500 150 830 190 835 30" stroke="#bd321f" stroke-width="16" stroke-dasharray="2 27"/><path d="M500 240V40" stroke="#1b94a1" stroke-width="44"/><path d="M500 236V46" stroke="#fff" stroke-width="5" stroke-dasharray="16 16"/></g></svg>
 <div><h3>Those who earned anger</h3><p>They knew the truth and did not follow it.</p></div>
 <div><h3>Those Allah has favoured</h3><p>The prophets, the truthful, the martyrs and the righteous, as named in 4:69.</p></div>
 <div><h3>Those who went astray</h3><p>They neglected to seek the truth, and lost their way.</p></div></div>
 <span class="src">Al-Mukhtasar 1:7, Ibn Kathir 1:7. The classical tafsirs also name particular communities as examples. They are not listed here.</span></section>
 
-<section class="two"><div><h2>When it was revealed</h2><dl>
+<section class="two"><div><h2 id="part-7">When it was revealed</h2><dl>
 <div><dt>Revealed in Makkah, early in the Prophet's ﷺ mission</dt><dd>Mujahid held that it was Madinan, but the majority disagreed with him.<span class="src">Al-Wahidi, Asbab al-Nuzul</span></dd></div>
 <div><dt>The evidence</dt><dd>Surah Al-Hijr, itself Makkan, already mentions the "seven oft-repeated" verses (15:87).<span class="src">Al-Wahidi, Ibn Kathir</span></dd></div>
 <div><dt>Among the first surahs</dt><dd>Al-Wahidi counts it as one of the first surahs of the Quran to be revealed.<span class="src">Al-Wahidi, Asbab al-Nuzul</span></dd></div></dl></div>
-<div><h2>Why it holds such a high place</h2><dl>
+<div><h2 id="part-8">Why it holds such a high place</h2><dl>
 <div><dt>The greatest surah in the Quran</dt><dd>The Prophet ﷺ taught it to Abu Sa'id ibn al-Mu'alla with this description.<span class="src">Al-Bukhari, in Ibn Kathir</span></dd></div>
 <div><dt>One of two lights</dt><dd>An angel brought the good news of two lights given to no prophet before: Al-Fatihah and the closing verses of Al-Baqarah.<span class="src">Muslim and An-Nasa'i, in Ibn Kathir</span></dd></div>
 <div><dt>Known by many names</dt><dd>Umm al-Kitab (Mother of the Book), As-Sab' al-Mathani (the Seven Oft-Repeated), Al-Hamd (the Praise), As-Salah (the Prayer), Ash-Shifa' (the Cure) and Ar-Ruqyah (the Remedy).<span class="src">Ibn Kathir, introduction to the surah</span></dd></div></dl></div></section>
 
-<section style="padding-top:0"><h2>Five lessons to live by</h2><p class="lead">Each lesson is shown with the words it rests on.</p><ol class="les">
+<section style="padding-top:0"><h2 id="part-9">Five lessons to live by</h2><p class="lead">Each lesson is shown with the words it rests on.</p><ol class="les">
 <li><div><h3>Begin with His name</h3><p>Saying Bismillah in eating, drinking and travelling renews our bond with Allah, and turns ordinary acts into worship.</p></div><div class="do"><b>Evidence</b><span class="qt">“The Holy Qur'an again and again instructs us to begin what we do with the name of Allah.”</span><span class="src">Ma'arif al-Qur'an 1:1</span></div></li>
 <li><div><h3>Hold hope and fear together</h3><p>Al-Qurtubi noted that "Lord of the worlds" carries a warning, and that the names of mercy straight after it give encouragement.</p></div><div class="do"><b>Evidence</b><span class="qt">“Hence, Rabb contains a warning while Ar-Rahman Ar-Rahim encourages.”</span><span class="src">Al-Qurtubi, in Ibn Kathir 1:3</span></div></li>
 <li><div><h3>Praise before you ask</h3><p>The surah praises Allah first and asks second. Allah Himself taught us this order.</p></div><div class="do"><b>Evidence</b><span class="qt">“This is the best method for seeking help, by first praising the one whom help is sought from and then asking for His aid”</span><span class="src">Ibn Kathir 1:5</span></div></li>
@@ -143,16 +156,17 @@ q{quotes:none}header{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}header sv
 <li><div><h3>Learn the path from its people</h3><p>The straight path is described through those who walk it, so we look for such people and follow their way.</p></div><div class="do"><b>Evidence</b><span class="qt">“if one wishes to follow the straight path, one should seek such and such men”</span><span class="src">Ma'arif al-Qur'an 1:7</span></div></li>
 </ol></section>
 
-<section style="padding-top:0"><h2>Where the Quran picks it up again</h2><ul class="two con">
+<section style="padding-top:0"><h2 id="part-10">Where the Quran picks it up again</h2><ul class="two con">
 <li><h3>Al-Hijr 15:87</h3><q>And We have certainly given you, [O Muḥammad], seven of the often repeated [verses] and the great Qur’ān.</q>The seven verses are Al-Fatihah.<span class="src">Ibn Kathir</span></li>
 <li><h3>An-Nisa 4:69</h3><q>And whoever obeys Allāh and the Messenger - those will be with the ones upon whom Allāh has bestowed favor of the prophets, the steadfast affirmers of truth, the martyrs and the righteous. And excellent are those as companions.</q>Names the people of verse 7.<span class="src">Ibn Kathir, Ma'arif al-Qur'an</span></li>
 <li><h3>Ghafir 40:16</h3><q>The Day they come forth nothing concerning them will be concealed from Allāh. To whom belongs [all] sovereignty this Day? To Allāh, the One, the Prevailing.</q>Shows the Day described in verse 4.<span class="src">Al-Mukhtasar</span></li>
 <li><h3>Ali 'Imran 3:8</h3><q>[Who say], "Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.</q>Quoted by Ibn Kathir on verse 6, as a prayer to stay guided.<span class="src">Ibn Kathir</span></li></ul></section>
 
-<section class="on" style="background:var(--blue);text-align:center"><p style="font:700 64px/1.5 Amiri,serif" lang="ar">آمين</p><h2>Ameen: "O Allah, accept our prayer"</h2><p style="max-width:58ch;margin:auto">It is recommended to say it after the surah. The Prophet ﷺ said that whoever's Ameen coincides with that of the angels will have their previous sins forgiven.<span class="src">Al-Bukhari and Muslim, in Ibn Kathir on 1:7</span></p></section>
+<section class="on" style="background:var(--blue);text-align:center"><p style="font:700 64px/1.5 Amiri,serif" lang="ar">آمين</p><h2 id="part-11">Ameen: "O Allah, accept our prayer"</h2><p style="max-width:58ch;margin:auto">It is recommended to say it after the surah. The Prophet ﷺ said that whoever's Ameen coincides with that of the angels will have their previous sins forgiven.<span class="src">Al-Bukhari and Muslim, in Ibn Kathir on 1:7</span></p></section>
 
 
-<footer><h2 style="font-size:26px">Sources</h2><ul>
+<nav class="navend" aria-label="More surahs"><div class="navpair"><a class="navnext" href="https://claude.ai/artifact/TJLoDFLFQ94JV5fVQ8ectQ"><span><small>Next</small> 2. Al-Baqarah</span><i aria-hidden="true">→</i></a></div><p><a href="https://claude.ai/artifact/9nophwKPmLi8idxeUnKPCP">All surahs</a><a href="#top">Back to top</a></p></nav>
+<footer><h2 id="part-12" style="font-size:26px">Sources</h2><ul>
 <li><b>Arabic:</b> Uthmani text from <a href="https://quran.com/1">Quran.com</a>, unaltered.</li>
 <li><b>Translation:</b> Saheeh International, via <a href="https://quranenc.com/en/browse/english_saheeh/1">QuranEnc</a>. Footnote numbers removed.</li>
 <li><b>Tafsir Ibn Kathir</b> (abridged English): <a href="https://quran.com/1:1/tafsirs/en-tafisr-ibn-kathir">Quran.com</a>. Allah's replies are quoted from this translation.</li>

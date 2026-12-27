@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NAMES = {"kathir": "Tafsir Ibn Kathir", "maarif": "Ma'arif al-Qur'an", "mukhtasar": "Al-Mukhtasar",
          "wahidi": "Al-Wahidi, Asbab al-Nuzul", "note": "Saheeh International footnote", "verse": "Quran"}
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+INDEX = "https://claude.ai/artifact/9nophwKPmLi8idxeUnKPCP"  # the private page made from index.html
 BANNED = ["try this", "reflection based on", "chosen for this page"]
 COLLECTORS = re.compile(r"Ahmad|Tirmidh|Dawud|Nasa'i|Majah|Tabarani|Hakim|Bazzar|Bayhaqi|Ibn Hibban|Abi Hatim|Ibn Ishaq|Wahidi|Daraqutni|Abu Ya'la")
 GRADED = re.compile(r"Bukhari|Muslim\b|sahih|hasan|authentic|graded", re.I)
@@ -76,6 +77,44 @@ def passage(kind, s, a):
     return t.get(a, "")
 
 EV = re.compile(r'(\w+) (\d+):(\d+)(?: "([^"]+)")?')
+
+@lru_cache(None)
+def surahs():
+    """Number, short name and link of every surah that has a page, in order."""
+    links = json.loads((ROOT / "pages.json").read_text(encoding="utf-8"))
+    found = {}
+    for f in sorted((ROOT / "content").glob("*.html")):
+        n = str(int(f.name[:3]))
+        if "poster" not in f.name and n in links:
+            h1 = re.search(r"<h1>(.*?)</h1>", f.read_text(encoding="utf-8"), re.S)[1]
+            found[int(n)] = (re.sub(r"<[^>]+>", "", h1).split(",")[0].strip(), links[n]["url"])
+    return found
+
+def navigate(body, n):
+    """Add the bar at the top, the links before the sources, and an anchor on each section heading."""
+    items = []
+    def anchor(m):
+        words = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m[3])).strip()
+        items.append(f'<li><a href="#part-{len(items) + 1}">{words}</a></li>')
+        return f'<{m[1]} id="part-{len(items)}"{m[2]}>{m[3]}</{m[1]}>'
+    def section(m):
+        # A section without an h2 is named by its first h3.
+        tag, count = ("h2", 0) if "<h2" in m[0] else ("h3", 1)
+        return re.sub(rf"<({tag})([^>]*)>(.*?)</{tag}>", anchor, m[0], count=count, flags=re.S)
+    body = re.sub(r"<(section|footer)\b.*?</\1>", section, body, flags=re.S)
+    def link(k, word, arrow):
+        if k not in surahs():
+            return ""
+        name, url = surahs()[k]
+        text = f'<span><small>{word}</small> {k}. {name}</span>'
+        mark = f'<i aria-hidden="true">{arrow}</i>'
+        return f'<a class="nav{word.lower()}" href="{url}">{mark + text if word == "Previous" else text + mark}</a>'
+    near = link(n - 1, "Previous", "←") + link(n + 1, "Next", "→")
+    top = (f'<nav class="navtop" id="top" aria-label="Surah by Surah"><a href="{INDEX}">All surahs</a>'
+           f'<details><summary>On this page</summary><ul>{"".join(items)}</ul></details><div class="navpair">{near}</div></nav>\n')
+    end = (f'<nav class="navend" aria-label="More surahs"><div class="navpair">{near}</div>'
+           f'<p><a href="{INDEX}">All surahs</a><a href="#top">Back to top</a></p></nav>\n')
+    return top + body.replace("<footer", end + "<footer", 1)
 
 class Page:
     def __init__(self, path):
@@ -184,7 +223,7 @@ class Page:
             css = (ROOT / "template/base.css").read_text()
             css = re.sub(r"\$(\w+)", lambda x: self.meta["theme"][x[1]], css) + self.meta.get("css", "")
             out = Template((ROOT / "template/base.html").read_text()).substitute(
-                title=html.escape(self.meta["title"]), search=html.escape(self.meta["search"]), css=css, body=body)
+                title=html.escape(self.meta["title"]), search=html.escape(self.meta["search"]), css=css, body=navigate(body, int(self.path.name[:3])))
         (ROOT / self.meta["out"]).write_text(out, encoding="utf-8")
         cell = lambda t: t.replace("|", "\\|")
         report = [f"# Evidence for {self.meta['title']}", "",

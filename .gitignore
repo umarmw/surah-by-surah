@@ -2,3 +2,7 @@
 sources/
 __pycache__/
 .DS_Store
+
+# Website output, made by tools/site.py
+dist/
+.netlify/

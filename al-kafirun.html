@@ -74,58 +74,71 @@ q{quotes:none}header{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}header sv
 @media(max-width:900px){.six{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:20px}}
 @media(max-width:640px){.duo{grid-template-columns:minmax(0,1fr)}.six{grid-template-columns:repeat(2,minmax(0,1fr))}.need text{font-size:30px}}
 .les .do{border-radius:4px 16px 16px 16px}.les .do q,.les .do .qt{font:700 19px/1.35 Alegreya,serif;display:block}.les .do b{display:block;font-size:15px;margin-bottom:2px}
+html{scroll-padding-top:16px}
+nav{padding:0 max(5vw,16px,calc((100vw - 1180px)/2));background:var(--bg)}nav a,nav summary{color:var(--ink);font-weight:700;text-decoration:none;min-height:44px;display:flex;align-items:center;cursor:pointer}nav a:hover,nav summary:hover{text-decoration:underline}
+nav a:focus-visible,nav summary:focus-visible{outline:3px solid var(--link);outline-offset:2px;border-radius:4px}nav i{font-style:normal}
+.navpair a{gap:10px}.navpair .navnext{margin-left:auto;text-align:right}.navpair small{font-size:14px;font-weight:500;color:var(--soft)}
+.navtop{display:flex;align-items:center;gap:0 26px;position:relative;z-index:2;padding-block:4px}.navtop .navpair{display:flex;gap:26px;margin-left:auto}.navtop .navpair small{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.navtop summary::after{content:"";width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);margin-left:9px}.navtop summary{list-style:none}.navtop summary::-webkit-details-marker{display:none}
+.navtop details ul{position:absolute;top:100%;left:max(5vw,16px,calc((100vw - 1180px)/2));right:max(5vw,16px,calc((100vw - 1180px)/2));max-width:760px;columns:2;column-gap:32px;background:var(--bg);border:1px solid var(--line);border-radius:0 0 14px 14px;padding:10px 20px 14px;box-shadow:0 14px 30px #00000038}
+.navtop details li{break-inside:avoid}.navtop details a{font-weight:500;line-height:1.25;padding-block:6px}
+.navend{border-top:1px solid var(--line);padding-block:26px}.navend .navpair{display:flex;gap:20px;justify-content:space-between}.navend .navpair a{font:700 clamp(21px,3vw,28px)/1.15 Alegreya,serif;gap:14px}.navend small{display:block;font-family:"Alegreya Sans",Candara,sans-serif;margin-bottom:3px}
+.navend p{display:flex;gap:28px;justify-content:center;margin-top:12px}
+@media(max-width:640px){.navtop{flex-wrap:wrap;justify-content:space-between}.navtop .navpair{width:100%;margin:0;border-top:1px solid var(--line)}.navtop details ul{columns:auto;top:49px;max-height:70vh;overflow-y:auto}.navtop .navpair{justify-content:space-between}}
+@media print{nav{display:none}}
 @media(min-width:641px){header>div{padding-bottom:196px}}.rep>div{display:grid;grid-template-columns:190px 1fr 1fr;gap:6px 18px;padding-block:16px;border-top:1px solid var(--line)}.rep .hd{border:0;padding-bottom:6px}.rep .hd b{font:700 21px/1.2 Alegreya,serif;color:var(--mark)}.rep p{background:var(--teal);color:#fff;border-radius:14px;padding:12px 16px}.rep p+p{background:var(--blue)}.rep .wide{grid-column:2/-1}.rep .src{grid-column:2/-1;margin:0}@media(max-width:640px){.rep>div{grid-template-columns:1fr}.rep .hd{display:none}.rep .wide,.rep .src{grid-column:auto}.rep p:not(.wide):before{content:'Verses 2 and 3: ';font-weight:700}.rep p+p:before{content:'Verses 4 and 5: '!important}}</style></head><body>
+<nav class="navtop" id="top" aria-label="Surah by Surah"><a href="https://claude.ai/artifact/9nophwKPmLi8idxeUnKPCP">All surahs</a><details><summary>On this page</summary><ul><li><a href="#part-1">Two kinds of worship</a></li><li><a href="#part-2">The refusal is final</a></li><li><a href="#part-3">What they offered him</a></li><li><a href="#part-4">Why does it say it twice?</a></li><li><a href="#part-5">Firm in faith, and still at peace</a></li><li><a href="#part-6">The greatness of Allah</a></li><li><a href="#part-7">When he recited it</a></li><li><a href="#part-8">More reports</a></li><li><a href="#part-9">Five lessons to live by</a></li><li><a href="#part-10">Where the Quran connects</a></li><li><a href="#part-11">Another &ldquo;Say&rdquo;</a></li><li><a href="#part-12">Sources</a></li></ul></details><div class="navpair"><a class="navprevious" href="https://claude.ai/artifact/ThCQ426R1JBkApYbM6TGRX"><i aria-hidden="true">←</i><span><small>Previous</small> 108. Al-Kawthar</span></a><a class="navnext" href="https://claude.ai/artifact/VPKBNxJjJHtf4qurbXEJYS"><span><small>Next</small> 110. An-Nasr</span><i aria-hidden="true">→</i></a></div></nav>
 <header class="door"><div><p class="name" lang="ar">الكافرون</p><h1>Al-Kafirun, The Disbelievers</h1><p>Quraysh offered to take turns: your God one year, our idols the next. This surah is the answer.</p></div><svg viewBox="0 0 600 442" style="overflow:visible" role="img" aria-label="Two roads part and run to opposite sides of the hills at first light"><circle cx="300" cy="252" r="92" fill="#f4b860"/><g stroke="#f4b860" stroke-width="9" stroke-linecap="round"><path d="M300 134V96M182 176L156 150M418 176L444 150M236 146L220 112M364 146L380 112"/></g><path fill="#5a5fae" d="M-2600 262H-900Q-700 236 -500 262T-60 262Q80 214 210 268T420 254T660 262H2600V442H-2600Z"/><path fill="#3f4590" d="M-2600 306H-900Q-700 330 -480 306T-40 306Q150 262 300 312T640 306H2600V442H-2600Z"/><path fill="#f6e3bf" d="M262 442Q276 384 200 354T40 318L48 312Q190 330 256 358T300 384Q300 370 344 358T552 312L560 318Q470 332 400 354T338 442Z"/><path fill="#c9742f" d="M300 384Q300 370 344 358T552 312L560 318Q470 332 400 354T338 442H300Z"/></svg></header>
 <section class="facts"><div><b>6</b><span>verses</span></div><div><b>109th</b><span>surah in the order of the Quran</span></div><div><b>1 answer</b><span>to every offer of mixing two religions</span></div><div><b>2 surahs</b><span>often recited together: this one and Al-Ikhlas</span></div></section>
 
 <section class="ask"><p class="say2">“This Surah is the Surah of disavowal from the deeds of the idolators.”</p><p>Ibn Kathir begins his explanation with these words. He adds that it commands complete separation from idol worship.<span class="src">Ibn Kathir</span></p></section>
 
-<section class="grp on few" style="background:var(--blue)"><div class="side"><h3>Two kinds of worship</h3><p>The Prophet ﷺ is told what to say.</p></div><ol>
+<section class="grp on few" style="background:var(--blue)"><div class="side"><h3 id="part-1">Two kinds of worship</h3><p>The Prophet ﷺ is told what to say.</p></div><ol>
 <li class="v"><p class="ar" lang="ar">قُلْ يَـٰٓأَيُّهَا ٱلْكَـٰفِرُونَ</p><div><p class="tr"><span class="no">1.</span> Say, "O disbelievers,</p><p>The Messenger ﷺ is told to address those who disbelieve in Allah.</p><span class="src">Al-Mukhtasar 109:1</span></div><div class="say"><b>Who is meant?</b>Every disbeliever on earth, but it was directed at the disbelievers of Quraysh in particular.<span class="src">Ibn Kathir</span></div></li>
 <li class="v"><p class="ar" lang="ar">لَآ أَعْبُدُ مَا تَعْبُدُونَ</p><div><p class="tr"><span class="no">2.</span> I do not worship what you worship.</p><p>I do not worship your idols, and I will not.</p><span class="src">Al-Mukhtasar 109:2</span></div><div class="say"><b>What did they worship?</b>Statues, and rivals they set up beside Allah.<span class="src">Ibn Kathir</span></div></li>
 <li class="v"><p class="ar" lang="ar">وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ</p><div><p class="tr"><span class="no">3.</span> Nor are you worshippers of what I worship.</p><p>You do not worship the One I worship, Allah alone.</p><span class="src">Al-Mukhtasar 109:3</span></div><div class="say"><b>Who is He?</b>Allah alone, who has no partner.<span class="src">Ibn Kathir</span></div></li>
 </ol></section>
 
-<section class="grp on few" style="background:var(--teal)"><div class="side"><h3>The refusal is final</h3><p>The words come again, and then the last word.</p></div><ol>
+<section class="grp on few" style="background:var(--teal)"><div class="side"><h3 id="part-2">The refusal is final</h3><p>The words come again, and then the last word.</p></div><ol>
 <li class="v"><p class="ar" lang="ar">وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ</p><div><p class="tr"><span class="no">4.</span> Nor will I be a worshipper of what you worship.</p><p>I do not follow your way of worship either.</p><span class="src">Ibn Kathir</span></div><div class="say"><b>Then how does he worship?</b>Only in the way that Allah loves and is pleased with.<span class="src">Ibn Kathir</span></div></li>
 <li class="v"><p class="ar" lang="ar">وَلَآ أَنتُمْ عَـٰبِدُونَ مَآ أَعْبُدُ</p><div><p class="tr"><span class="no">5.</span> Nor will you be worshippers of what I worship.</p><p>You do not follow what Allah commanded about how to worship Him.</p><span class="src">Ibn Kathir</span></div><div class="say"><b>What did they follow?</b>Something they had made up themselves.<span class="src">Ibn Kathir</span></div></li>
 <li class="v"><p class="ar" lang="ar">لَكُمْ دِينُكُمْ وَلِىَ دِينِ</p><div><p class="tr"><span class="no">6.</span> For you is your religion, and for me is my religion."</p><p>You have the religion you made up. I have the religion Allah revealed to me.</p><span class="src">Al-Mukhtasar 109:6</span></div><div class="say"><b>Does this approve of disbelief?</b>No. It means that each will be repaid for their own deeds.<span class="src">Ma'arif al-Qur'an 109:1</span></div></li>
 </ol></section>
 
-<section class="grp on" style="background:var(--red)"><div class="side"><h3>What they offered him</h3><p>The reports describe several offers, made at different times. They hoped to reach a compromise.</p></div><ol class="sc">
+<section class="grp on" style="background:var(--red)"><div class="side"><h3 id="part-3">What they offered him</h3><p>The reports describe several offers, made at different times. They hoped to reach a compromise.</p></div><ol class="sc">
 <li><h4>Take turns</h4><p>He would worship their idols for a year, and they would worship Allah for a year.</p><span class="src">Ibn Ishaq, from Ibn 'Abbas, in Ma'arif al-Qur'an</span></li>
 <li><h4>Wealth and leadership</h4><p>They would make him the richest man in Makkah and follow him as their leader, if he stopped speaking against their gods.</p><span class="src">At-Tabarani, from Ibn 'Abbas, in Ma'arif al-Qur'an</span></li>
 <li><h4>Just touch them</h4><p>He only had to touch some of their gods, and they would believe him.</p><span class="src">Abu Salih, from Ibn 'Abbas, in Ma'arif al-Qur'an</span></li>
 </ol></section>
 
-<section><h2>Why does it say it twice?</h2><p class="lead">Verses 4 and 5 sound like verses 2 and 3. Scholars explain this in three ways.<span class="src">Ma'arif al-Qur'an 109:1</span></p>
+<section><h2 id="part-4">Why does it say it twice?</h2><p class="lead">Verses 4 and 5 sound like verses 2 and 3. Scholars explain this in three ways.<span class="src">Ma'arif al-Qur'an 109:1</span></p>
 <div class="rep"><div class="hd"><span></span><b>Verses 2 and 3</b><b>Verses 4 and 5</b></div>
 <div><h3>Two times</h3><p>Now: I do not worship what you worship today.</p><p>The future: I never will, and you will go on as you are.</p><span class="src">Given from Al-Bukhari</span></div>
 <div><h3>Two differences</h3><p>What is worshipped: idols, or Allah alone.</p><p>How: a way people made up, or the way Allah revealed.</p><span class="src">Preferred by Ibn Kathir</span></div>
 <div><h3>Emphasis</h3><p class="wide">The words are repeated to make the refusal firm, and to reject every one of the offers.</p><span class="src">Other commentators</span></div></div></section>
 
-<section style="background:var(--tint)"><h2>Firm in faith, and still at peace</h2><p class="lead" style="margin-bottom:0">Some said that this surah was abrogated. Ma'arif al-Qur'an says that the correct view, held by most scholars, is that it was not.</p><div class="duo">
+<section style="background:var(--tint)"><h2 id="part-5">Firm in faith, and still at peace</h2><p class="lead" style="margin-bottom:0">Some said that this surah was abrogated. Ma'arif al-Qur'an says that the correct view, held by most scholars, is that it was not.</p><div class="duo">
 <div><h3>What it refuses</h3><p>A deal that mixes other beliefs and worship into Islam, or asks a Muslim to leave Islam for a time.</p><span class="src">Ma'arif al-Qur'an 109:1</span></div>
 <div><h3>What it does not refuse</h3><p>A peace treaty that asks for no change of faith. The Prophet ﷺ made one with the Jews when he moved to Madinah.</p><span class="src">Ma'arif al-Qur'an 109:1</span></div>
 </div></section>
 
-<section><h2>The greatness of Allah</h2><p class="lead">What this surah says about the One the Prophet ﷺ worships.</p><ul class="three">
+<section><h2 id="part-6">The greatness of Allah</h2><p class="lead">What this surah says about the One the Prophet ﷺ worships.</p><ul class="three">
 <li><span class="big">He alone is God</span><p>Nothing else is truly worthy of worship.</p><span class="src">Ibn Kathir</span></li>
 <li><span class="big">He has no partner</span><p>He is not one god among many, to be worshipped in turns.</p><span class="src">109:3. Ibn Kathir</span></li>
 <li><span class="big">He shows the way to Him</span><p>People do not invent it. He sent His Messenger ﷺ with it.</p><span class="src">Ibn Kathir</span></li>
 </ul></section>
 
-<section class="two" style="background:var(--tint)"><div><h2>When he recited it</h2><dl>
+<section class="two" style="background:var(--tint)"><div><h2 id="part-7">When he recited it</h2><dl>
 <div><dt>Before Fajr</dt><dd>He recited this surah and Al-Ikhlas in the two voluntary rak'ahs of the morning prayer.<span class="src">Muslim, from Abu Hurayrah, in Ibn Kathir</span></dd></div>
 <div><dt>After Tawaf</dt><dd>He recited the same two surahs in the two rak'ahs of Tawaf, the walk around the Ka'bah.<span class="src">Muslim, from Jabir, in Ibn Kathir</span></dd></div>
 </dl></div>
-<div><h2>More reports</h2><dl>
+<div><h2 id="part-8">More reports</h2><dl>
 <div><dt>After Maghrib</dt><dd>Ibn 'Umar watched him recite the two surahs before Fajr and after the sunset prayer, more than twenty times.<span class="src">Ahmad, in Ibn Kathir</span></dd></div>
 <div><dt>Before sleep</dt><dd>He taught Companions to recite it at bedtime, as freedom from idolatry.<span class="src">At-Tirmidhi and Abu Dawud, in Ma'arif al-Qur'an. No grading is given there.</span></dd></div>
 </dl></div>
 </section>
 
-<section><h2>Five lessons to live by</h2><p class="lead">Each lesson is shown with the words it rests on.</p><ol class="les">
+<section><h2 id="part-9">Five lessons to live by</h2><p class="lead">Each lesson is shown with the words it rests on.</p><ol class="les">
 <li><div><h3>Worship Allah alone</h3><p>This is the first half of the statement of Islam.</p></div><div class="do"><b>Evidence</b><span class="qt">“there is no (true) object of worship except Allah”</span><span class="src">Ibn Kathir</span></div></li>
 <li><div><h3>Worship Him the way He taught</h3><p>The second half of the statement of Islam: the way to Allah is the way His Messenger ﷺ brought.</p></div><div class="do"><b>Evidence</b><span class="qt">“I only worship Allah in the manner in which He loves and is pleased with.”</span><span class="src">Ibn Kathir, explaining verse 4</span></div></li>
 <li><div><h3>Do not bargain with your faith</h3><p>Not for a year, and not for wealth.</p></div><div class="do"><b>Evidence</b><span class="qt">“There is no room for compromise in the matter of Divine Law or the basic tenets of Divine religion”</span><span class="src">Ma'arif al-Qur'an 109:1</span></div></li>
@@ -133,16 +146,17 @@ q{quotes:none}header{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}header sv
 <li><div><h3>Remember that you will answer for your own deeds</h3><p>This is one meaning of the last verse.</p></div><div class="do"><b>Evidence</b><span class="qt">“each one will be requited for his own deeds”</span><span class="src">Ma'arif al-Qur'an 109:1</span></div></li>
 </ol></section>
 
-<section style="padding-top:0"><h2>Where the Quran connects</h2><ul class="two con">
+<section style="padding-top:0"><h2 id="part-10">Where the Quran connects</h2><ul class="two con">
 <li><h3>Yunus 10:41</h3><q>And if they deny you, [O Muḥammad], then say, "For me are my deeds, and for you are your deeds. You are disassociated from what I do, and I am disassociated from what you do."</q>Quoted by Ibn Kathir as similar to verse 6.<span class="src">Ibn Kathir</span></li>
 <li><h3>Al-Qasas 28:55</h3><q>For us are our deeds, and for you are your deeds.</q>Also quoted by Ibn Kathir on verse 6.<span class="src">Ibn Kathir</span></li>
 <li><h3>An-Najm 53:23</h3><q>They follow not except assumption and what [their] souls desire, and there has already come to them from their Lord guidance.</q>Quoted by Ibn Kathir on worship that people make up.<span class="src">Ibn Kathir</span></li>
 <li><h3>Al-Anfal 8:61</h3><q>And if they incline to peace, then incline to it [also] and rely upon Allāh. Indeed, it is He who is the Hearing, the Knowing.</q>Quoted in Ma'arif al-Qur'an to show that peace treaties are allowed.<span class="src">Ma'arif al-Qur'an 109:1</span></li>
 </ul></section>
 
-<section class="on ask close key" style="background:var(--blue)"><h2>Another &ldquo;Say&rdquo;</h2><p class="ar" lang="ar" style="max-width:none">قُلِ ٱللَّهَ أَعْبُدُ مُخْلِصًا لَّهُۥ دِينِى</p><p class="tr">Say, "Allāh [alone] do I worship, sincere to Him in my religion,</p><p>Another verse that tells the Prophet ﷺ to say whom he worships.<span class="src">39:14</span></p></section>
+<section class="on ask close key" style="background:var(--blue)"><h2 id="part-11">Another &ldquo;Say&rdquo;</h2><p class="ar" lang="ar" style="max-width:none">قُلِ ٱللَّهَ أَعْبُدُ مُخْلِصًا لَّهُۥ دِينِى</p><p class="tr">Say, "Allāh [alone] do I worship, sincere to Him in my religion,</p><p>Another verse that tells the Prophet ﷺ to say whom he worships.<span class="src">39:14</span></p></section>
 
-<footer><h2 style="font-size:26px">Sources</h2><ul>
+<nav class="navend" aria-label="More surahs"><div class="navpair"><a class="navprevious" href="https://claude.ai/artifact/ThCQ426R1JBkApYbM6TGRX"><i aria-hidden="true">←</i><span><small>Previous</small> 108. Al-Kawthar</span></a><a class="navnext" href="https://claude.ai/artifact/VPKBNxJjJHtf4qurbXEJYS"><span><small>Next</small> 110. An-Nasr</span><i aria-hidden="true">→</i></a></div><p><a href="https://claude.ai/artifact/9nophwKPmLi8idxeUnKPCP">All surahs</a><a href="#top">Back to top</a></p></nav>
+<footer><h2 id="part-12" style="font-size:26px">Sources</h2><ul>
 <li><b>Arabic:</b> Uthmani text from <a href="https://quran.com/109">Quran.com</a>, unaltered.</li>
 <li><b>Translation:</b> Saheeh International, via <a href="https://quranenc.com/en/browse/english_saheeh/109">QuranEnc</a>. Footnote numbers removed. Lines ending in "…" are excerpts.</li>
 <li><b>Tafsir Ibn Kathir</b> (abridged English) and <b>Ma'arif al-Qur'an</b>, Mufti Muhammad Shafi: <a href="https://quran.com/109:1/tafsirs/en-tafisr-ibn-kathir">Quran.com</a>.</li>
